@@ -1,0 +1,12 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S04,2025-11-02,,"None of the above, I did not perform any type of physical activity",,,60,840,,,,
+S04,2025-11-04,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",重い荷物を運びました,120,840,,,,
+S04,2025-11-04,,"None of the above, I did not perform any type of physical activity",,,66,1080,,,,
+S04,2025-11-15,,"None of the above, I did not perform any type of physical activity",,,85,600,,,,
+S04,2025-11-17,,"None of the above, I did not perform any type of physical activity",,,80,720,,,,
+S04,2025-11-17,,"None of the above, I did not perform any type of physical activity",,,30,1200,,,,
+S04,2025-11-18,,"None of the above, I did not perform any type of physical activity",,,80,1200,,,,
+S04,2025-11-19,,"None of the above, I did not perform any type of physical activity",,,80,1320,,,,
+S04,2025-11-21,,"None of the above, I did not perform any type of physical activity",,,90,720,,,,
+S04,2025-11-21,,"None of the above, I did not perform any type of physical activity",,,60,1140,,,,
+S04,2025-11-23,,"None of the above, I did not perform any type of physical activity",,,100,780,,,,

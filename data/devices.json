@@ -1,0 +1,266 @@
+[
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_4995",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "4995",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_5054",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "5054",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_5179",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "5179",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_5237",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "5237",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_5379",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "5379",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_5467",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "5467",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_5501",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "5501",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_5729",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "5729",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_6510",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "6510",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_6542",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "6542",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "JP_ACTLUMUS_6678",
+    "device_manufacturer": "Condor Instruments",
+    "device_model": "ActLumus AL0101",
+    "device_serial_number": "6678",
+    "device_calibration_date": "uncalibrated",
+    "device_firmware_version": "1.8",
+    "device_datasheet_id": "actlumus-al0101",
+    "device_sensors": [
+      {
+        "device_sensor_type": "spectral, photopic, and melanopic light sensor"
+      },
+      {
+        "device_sensor_type": "triaxial accelerometer"
+      },
+      {
+        "device_sensor_type": "skin and ambient temperature sensor"
+      },
+      {
+        "device_sensor_type": "capacitive off-wrist sensor"
+      }
+    ]
+  }
+]

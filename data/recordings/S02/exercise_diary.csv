@@ -1,0 +1,8 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S02,2025-10-19,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)",Both indoors and outdoors,散歩,60,240,,,,
+S02,2025-10-20,,"None of the above, I did not perform any type of physical activity",,,5,240,,,,
+S02,2025-10-20,,"None of the above, I did not perform any type of physical activity",,,5,240,,,,
+S02,2025-10-21,,"None of the above, I did not perform any type of physical activity",,,5,300,,,,
+S02,2025-10-21,,"None of the above, I did not perform any type of physical activity",,,5,300,,,,
+S02,2025-10-22,,"None of the above, I did not perform any type of physical activity",,,5,240,,,,
+S02,2025-10-22,,"None of the above, I did not perform any type of physical activity",,,120,180,,,,

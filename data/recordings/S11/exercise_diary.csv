@@ -1,0 +1,8 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S11,2025-11-10,,"None of the above, I did not perform any type of physical activity",,,120,720,,,,
+S11,2025-11-11,,"None of the above, I did not perform any type of physical activity",,,20,600,,,,
+S11,2025-11-12,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",自転車でのやや長めのいどう,110,500,,,,
+S11,2025-11-13,,"None of the above, I did not perform any type of physical activity",,,20,720,,,,
+S11,2025-11-14,,"Vigorous (causing large increases in heart rate and breathing, e.g. running)",Indoors (e.g. gym or home workout),バドミントン,20,700,,,,
+S11,2025-11-15,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",散歩,180,400,,,,
+S11,2025-11-16,,"None of the above, I did not perform any type of physical activity",,,40,730,,,,

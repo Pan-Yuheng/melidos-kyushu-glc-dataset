@@ -1,0 +1,10 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S14,2025-11-16,,"None of the above, I did not perform any type of physical activity",,,0,480,,,,
+S14,2025-11-16,,"None of the above, I did not perform any type of physical activity",,,0,480,,,,
+S14,2025-11-17,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",家と学校の間を歩いて往復すると、だいたい30分くらいかかるんだけど、特に学校へ向かう道はほぼ登山みたいなものなんです。,30,480,,,,
+S14,2025-11-18,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",散歩,45,480,,,,
+S14,2025-11-19,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",坂道を走った,60,720,,,,
+S14,2025-11-20,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",歩いて学校に通う,60,720,,,,
+S14,2025-11-13,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",Take a walk outdoors,60,240,,,,
+S14,2025-11-14,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)","Taking a walk, jogging",120,240,,,,
+S14,2025-11-15,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",Walking to and from places,120,360,,,,

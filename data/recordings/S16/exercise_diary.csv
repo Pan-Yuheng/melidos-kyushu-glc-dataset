@@ -1,0 +1,7 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S16,2025-11-13,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)",Indoors (e.g. gym or home workout),situp,60,300,,,,
+S16,2025-11-14,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",cycling,60,300,,,,
+S16,2025-11-16,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",walking,120,300,,,,
+S16,2025-11-17,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",cycling,70,400,,,,
+S16,2025-11-19,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",cylcling,40,400,,,,
+S16,2025-11-21,,"Nonne of the above, I did not perform any type of physical activity",,,0,500,,,,

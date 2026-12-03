@@ -1,0 +1,8 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S12,2025-11-10,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)",Indoors (e.g. gym or home workout),腹筋、胸筋周りの筋トレ,0,480,,,,
+S12,2025-11-11,,"Vigorous (causing large increases in heart rate and breathing, e.g. running)",Indoors (e.g. gym or home workout),バドミントンを3時間ほど,40,420,,,,
+S12,2025-11-12,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)",Indoors (e.g. gym or home workout),体幹、上半身筋トレ,40,500,,,,
+S12,2025-11-13,,"None of the above, I did not perform any type of physical activity",,,0,720,,,,
+S12,2025-11-14,,"Vigorous (causing large increases in heart rate and breathing, e.g. running)",Indoors (e.g. gym or home workout),4時間のバドミントン,30,300,,,,
+S12,2025-11-15,,"Vigorous (causing large increases in heart rate and breathing, e.g. running)",Indoors (e.g. gym or home workout),2時間　バドミントン,90,300,,,,
+S12,2025-11-16,,"Vigorous (causing large increases in heart rate and breathing, e.g. running)",Indoors (e.g. gym or home workout),バドミントン　3時間,30,360,,,,

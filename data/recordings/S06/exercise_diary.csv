@@ -1,0 +1,8 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S06,2025-11-01,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",自転車漕ぎました,50,660,,,,
+S06,2025-11-02,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",家から学校まで自転車、学校内を軽く走った,30,300,,,,
+S06,2025-11-03,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",バイト先まで自転車で行った20分くらい,60,810,,,,
+S06,2025-11-04,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",学校や友達の家まで自転車を漕いだ,50,600,,,,
+S06,2025-11-05,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",学校から家まで自転車を漕いだ,30,720,,,,
+S06,2025-11-06,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",家から職場まで自転車を漕いだ,60,920,,,,
+S06,2025-11-07,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",学校から家まで歩いた,30,555,,,,

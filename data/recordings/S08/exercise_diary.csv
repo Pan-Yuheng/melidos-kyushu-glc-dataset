@@ -1,0 +1,6 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S08,2025-11-09,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",徒歩,0,600,,,,
+S08,2025-11-10,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",徒歩,40,600,,,,
+S08,2025-11-11,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",徒歩,60,600,,,,
+S08,2025-11-12,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",サイクリング,90,660,,,,
+S08,2025-11-13,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",徒歩,60,720,,,,

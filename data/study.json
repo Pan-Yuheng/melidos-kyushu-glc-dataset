@@ -1,0 +1,133 @@
+[
+  {
+    "schema_version": "3.2.0",
+    "study_internal_id": "MELIDOS_JAPAN_2025",
+    "study_title": "Personal light exposure dataset for Fukuoka, Japan",
+    "study_preregistration": "The study was not preregistered.",
+    "study_ethics": "Kyushu University 715－②",
+    "study_short_description": "MeLiDos field study data collected by Kyushu University.",
+    "study_sample": "Fourteen participants from the MeLiDos Fukuoka field site.",
+    "study_groups": [
+      {
+        "study_group_name": "Fukuoka participants",
+        "study_group_size": 14,
+        "study_group_inclusion": [
+          "Aged 18–34 years",
+          "Normal colour vision"
+        ],
+        "study_group_exclusion": [
+          "Eye disease",
+          "Night-shift or early-morning work",
+          "Smoking",
+          "Sleep disorder",
+          "Psychiatric condition"
+        ],
+        "study_group_datasets": [
+          "MELIDOS_JAPAN_2025_S02",
+          "MELIDOS_JAPAN_2025_S03",
+          "MELIDOS_JAPAN_2025_S04",
+          "MELIDOS_JAPAN_2025_S05",
+          "MELIDOS_JAPAN_2025_S06",
+          "MELIDOS_JAPAN_2025_S07",
+          "MELIDOS_JAPAN_2025_S08",
+          "MELIDOS_JAPAN_2025_S09",
+          "MELIDOS_JAPAN_2025_S10",
+          "MELIDOS_JAPAN_2025_S11",
+          "MELIDOS_JAPAN_2025_S12",
+          "MELIDOS_JAPAN_2025_S14",
+          "MELIDOS_JAPAN_2025_S15",
+          "MELIDOS_JAPAN_2025_S16"
+        ]
+      }
+    ],
+    "study_setting": "Field study",
+    "study_geographical_location": "Fukuoka, Japan",
+    "study_contributors": [
+      {
+        "contributor_full_name": "Yuheng Pan",
+        "contributor_roles": [
+          "author"
+        ],
+        "contributor_email": "pan.yuheng.302@s.kyushu-u.ac.jp",
+        "contributor_institution": {
+          "contributor_institution_name": "Kyushu University",
+          "contributor_institution_country": "Japan",
+          "contributor_institution_city": "Fukuoka"
+        }
+      },
+      {
+        "contributor_full_name": "Shigekazu Higuchi",
+        "contributor_roles": [
+          "author"
+        ],
+        "contributor_email": "higu-s@design.kyushu-u.ac.jp",
+        "contributor_orcid": "0000-0001-7131-0792",
+        "contributor_institution": {
+          "contributor_institution_name": "Kyushu University",
+          "contributor_institution_country": "Japan",
+          "contributor_institution_city": "Fukuoka"
+        }
+      },
+      {
+        "contributor_full_name": "Taisuke Eto",
+        "contributor_roles": [
+          "author"
+        ],
+        "contributor_institution": {
+          "contributor_institution_name": "Technical University of Munich",
+          "contributor_institution_country": "Germany",
+          "contributor_institution_city": "Tübingen"
+        }
+      },
+      {
+        "contributor_full_name": "Johannes Zauner",
+        "contributor_roles": [
+          "author"
+        ],
+        "contributor_institution": {
+          "contributor_institution_name": "Technical University of Munich",
+          "contributor_institution_country": "Germany",
+          "contributor_institution_city": "Tübingen"
+        }
+      },
+      {
+        "contributor_full_name": "Manuel Spitschan",
+        "contributor_roles": [
+          "author"
+        ],
+        "contributor_institution": {
+          "contributor_institution_name": "Technical University of Munich",
+          "contributor_institution_country": "Germany",
+          "contributor_institution_city": "Tübingen"
+        }
+      }
+    ],
+    "study_datasets": [
+      "MELIDOS_JAPAN_2025_S02",
+      "MELIDOS_JAPAN_2025_S03",
+      "MELIDOS_JAPAN_2025_S04",
+      "MELIDOS_JAPAN_2025_S05",
+      "MELIDOS_JAPAN_2025_S06",
+      "MELIDOS_JAPAN_2025_S07",
+      "MELIDOS_JAPAN_2025_S08",
+      "MELIDOS_JAPAN_2025_S09",
+      "MELIDOS_JAPAN_2025_S10",
+      "MELIDOS_JAPAN_2025_S11",
+      "MELIDOS_JAPAN_2025_S12",
+      "MELIDOS_JAPAN_2025_S14",
+      "MELIDOS_JAPAN_2025_S15",
+      "MELIDOS_JAPAN_2025_S16"
+    ],
+    "study_type": "field study",
+    "study_funding_sources": [
+      "Kakenhi 23K27260"
+    ],
+    "study_keywords": [
+      "light exposure",
+      "circadian",
+      "wearable sensor",
+      "MeLiDos",
+      "Fukuoka"
+    ]
+  }
+]

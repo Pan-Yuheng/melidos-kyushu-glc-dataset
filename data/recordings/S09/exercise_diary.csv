@@ -1,0 +1,5 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S09,2025-11-07,,"None of the above, I did not perform any type of physical activity",,,10,300,,,,
+S09,2025-11-08,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",街中のウォーキング,60,300,,,,
+S09,2025-11-09,,"None of the above, I did not perform any type of physical activity",,,0,60,,,,
+S09,2025-11-11,,"None of the above, I did not perform any type of physical activity",,,0,300,,,,

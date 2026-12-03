@@ -1,0 +1,8 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S05,2025-11-01,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)",Both indoors and outdoors,運搬作業,60,270,,,,
+S05,2025-11-02,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)",Both indoors and outdoors,運搬作業,30,270,,,,
+S05,2025-11-03,,"None of the above, I did not perform any type of physical activity",,,10,600,,,,
+S05,2025-11-04,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",自転車を漕ぐ,40,600,,,,
+S05,2025-11-05,,"None of the above, I did not perform any type of physical activity",,,30,720,,,,
+S05,2025-11-06,,"None of the above, I did not perform any type of physical activity",,,15,1200,,,,
+S05,2025-11-07,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)",自転車での移動,60,720,,,,

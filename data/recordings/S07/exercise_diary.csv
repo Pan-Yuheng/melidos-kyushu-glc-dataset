@@ -1,0 +1,12 @@
+Id,Date,instructions,intensity,location,type,commute,sedentary,light_glasses,startdate_3,enddate_3,type_english
+S07,2025-11-01,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)",Both indoors and outdoors,"ずっと歩き回っていた、ときおり小走り。
+バイオリンを弾いた
+ヒールを履いていたのでずっと足は強張っていた。",30,90,,,,
+S07,2025-11-02,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)",Both indoors and outdoors,ひたすら歩く、たまに小走り,180,180,,,,
+S07,2025-11-03,,"Moderate (causing moderate increases in heart rate and breathing, e.g. cycling in the city)","Outdoors (e.g. running, cycling in the city)","テントや椅子机などを運んだ
+呼ばれて全速力で外を走った",30,60,,,,
+S07,2025-11-04,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",寝坊したので大学まで走った,60,600,,,,
+S07,2025-11-05,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",遅刻しかけて走った,20,960,,,,
+S07,2025-11-06,,"None of the above, I did not perform any type of physical activity",,,60,1000,,,,
+S07,2025-11-07,,"Light (causing small to no increases in heart rate and breathing, e.g. taking a stroll in the park)","Outdoors (e.g. running, cycling in the city)",電車に間に合わない予感がして走った。少しだけ,60,1000,,,,
+S07,2025-11-12,,"None of the above, I did not perform any type of physical activity",,,5,1080,,,,
